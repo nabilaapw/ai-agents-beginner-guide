@@ -18,18 +18,20 @@ Plain-English guides that explain AI agents, tool use, and MCP to complete begin
 
 | Path | Content |
 |------|---------|
-| `guides/` | Step-by-step explainers, one topic per file |
-| `glossary.md` | Short definitions of common terms |
-| `CONTRIBUTING.md` | How to suggest fixes or new topics |
+| [`guides/`](guides/) | Step-by-step explainers, one topic per file |
+| [`glossary.md`](glossary.md) | Short definitions of common terms |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to suggest fixes or new topics |
 
-## Planned guides
+## Guides
 
-1. What is an AI agent?
-2. Tools and tool use
-3. MCP (Model Context Protocol) explained
-4. Memory and planning
+| # | Guide | Status |
+|---|-------|--------|
+| 1 | [What is an AI agent?](guides/01-what-is-an-ai-agent.md) | Draft |
+| 2 | [Tools and tool use](guides/02-tools-and-tool-use.md) | Draft |
+| 3 | [MCP explained](guides/03-mcp-explained.md) | Draft |
+| 4 | [Memory and planning](guides/04-memory-and-planning.md) | Draft |
 
-Each guide will be marked as *planned*, *draft*, or *done* in this README.
+"Draft" means the guide is readable but has not yet been reviewed by other people. Feedback is welcome.
 
 ## How to read
 
@@ -37,8 +39,8 @@ Start with guide 1 and go in order. Every guide ends with a short "check yoursel
 
 ## Contributing
 
-Found a mistake or an unclear sentence? Open an issue or a pull request. See `CONTRIBUTING.md`.
+Found a mistake or an unclear sentence? Open an issue or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See [LICENSE](LICENSE).
